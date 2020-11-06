@@ -48,10 +48,9 @@ Challenges
 RUNES
 
 Runes can be found randomly after exploring an area, and will pop a notification on the gear tab when found.
-Runes give unique bonuses and have a level based on where they were found. Two identical runes can be levelled up to the next tier with a chunk of motes.
+Runes give unique bonuses and have a level based on where they were found.
 Potentially give the ability to reforge a rune or create a new rune with motes?
-Each rune represents a single phonetic sound and gives a flat bonus to a single area.
-Placing runes in a row with the correct sockets creates runewords which give bonuses based on the average level of all runes.
+Placing runes in a row with the correct names creates runewords which give bonuses based on the average level of all runes.
 
 rune names: !Sok, !Tak, !El, !Rath, !Vel, !Tyr, !Kor, !Eld, !Eid, !Ryn, !Ber, !Ley, Est, Lem, Urd, Lah, Quil, Zel, Run
 
