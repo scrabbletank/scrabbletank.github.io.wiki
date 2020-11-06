@@ -6,9 +6,11 @@
 ### r6
 
 ##### Runes update
+
 Things from my todo list/planning notepad
 
 MONSTER TRAITS
+
 appear in region 3+
 
 - Dire - only through moon perks, gives ~20% increased stats and rewards with motes
@@ -20,6 +22,7 @@ appear in region 3+
 - Beserk - 20% hit chance, 10% regen, 8% chance of followthrough
 
 Alchemy Lab
+
 End of each day, consumes resources to create resources a tier +1
 available after exploring 1 tile in the next region
 
@@ -30,6 +33,7 @@ available after exploring 1 tile in the next region
 - Lv 5    - consumes 77 of each to produce 8 of each +1               ~1:9 ratio
 
 Challenges
+
 5x completions per challenge.
 
 - A Matter of Years - reach world 2 in 9-7-5-3-1 years, gives 15% moonlight
@@ -42,6 +46,7 @@ Challenges
 
 
 RUNES
+
 Runes can be found randomly after exploring an area, and will pop a notification on the gear tab when found.
 Runes give unique bonuses and have a level based on where they were found. Two identical runes can be levelled up to the next tier with a chunk of motes.
 Potentially give the ability to reforge a rune or create a new rune with motes?
